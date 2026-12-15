@@ -32,4 +32,4 @@ Je combine une solide culture économique (compréhension des comportements, év
 ###  Me contacter
 * **Localisation :** Lyon, France
 * **Disponibilité :** Stage de fin d'études (4 à 6 mois) à partir de février/mars 2027
-* **LinkedIn :**[ [Ton lien LinkedIn]](./https://www.linkedin.com/in/rania-belghiti-81aa85339/).**
+* **LinkedIn :**[ [Ici]](./https://www.linkedin.com/in/rania-belghiti-81aa85339/).**
